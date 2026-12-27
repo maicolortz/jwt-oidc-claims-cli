@@ -1,0 +1,4 @@
+{
+  "note": "Synthetic demo unsigned JWT built strictly from placeholder fields (zero credentials).",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImRlbW8ta2V5LTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJhY2N0XzMwMCIsImlzcyI6Imh0dHBzOi8vaWRwLmV4YW1wbGUuaW52YWxpZCIsImF1ZCI6ImFwaS5leGFtcGxlLmludmFsaWQiLCJpYXQiOjE3OTgzNTQ4MDAsImV4cCI6MTc5ODM2MjAwMCwiZW1haWxfdmVyaWZpZWQiOnRydWV9.demo_sig"
+}
